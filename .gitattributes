@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Test vector bytes are hashed and signed: never convert line endings.
+testvectors/** -text
