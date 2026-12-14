@@ -1,0 +1,18 @@
+[
+  {
+    "id": "txt-001",
+    "type": "text_pattern",
+    "value": "บัญชีของคุณถูกระงับ กรุณายืนยันตัวตน",
+    "severity": "medium",
+    "action": "warn",
+    "description": "ตัวอย่างทดสอบ: ข้อความหลอกให้กดลิงก์"
+  },
+  {
+    "id": "tel-001",
+    "type": "phone_number",
+    "value": "+66000000000",
+    "severity": "low",
+    "action": "warn",
+    "description": "ตัวอย่างทดสอบ: เบอร์ปลอมที่ไม่มีอยู่จริง"
+  }
+]

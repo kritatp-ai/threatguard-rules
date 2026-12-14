@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dom-001",
+    "type": "domain",
+    "value": "ktb-secure-login.test",
+    "severity": "high",
+    "action": "block_and_warn",
+    "description": "ตัวอย่างทดสอบ: โดเมนปลอมเลียนแบบธนาคาร (.test ไม่มีอยู่จริง)"
+  },
+  {
+    "id": "dom-002",
+    "type": "domain",
+    "value": "scb-verify-account.test",
+    "severity": "high",
+    "action": "block_and_warn",
+    "description": "ตัวอย่างทดสอบ"
+  },
+  {
+    "id": "dpat-001",
+    "type": "domain_pattern",
+    "value": "*kasikorn*-update.test",
+    "severity": "medium",
+    "action": "warn",
+    "description": "ตัวอย่างทดสอบ: * แทนตัวอักษรใดก็ได้"
+  }
+]
