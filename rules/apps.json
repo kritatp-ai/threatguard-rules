@@ -1,0 +1,30 @@
+[
+  {
+    "id": "hash-001",
+    "type": "hash",
+    "value": "c759f21c7833f6efac33c0f6c90d82860e380de0b87bcf8d825618b6a1834c5e",
+    "severity": "high",
+    "action": "block_and_warn",
+    "description": "ตัวอย่างทดสอบ: sha256 ของข้อความ threatguard-test-sample-apk-1 ไม่ใช่มัลแวร์จริง"
+  },
+  {
+    "id": "cert-001",
+    "type": "cert_fingerprint",
+    "value": "3e55f8441bcfe37469d1bda2ee9c38bbaa2db9491f701b95817ee46c2565f7c6",
+    "severity": "high",
+    "action": "warn",
+    "description": "ตัวอย่างทดสอบ: sha256 ของข้อความ threatguard-test-sample-cert-1"
+  },
+  {
+    "id": "perm-001",
+    "type": "permission_combo",
+    "value": [
+      "android.permission.BIND_ACCESSIBILITY_SERVICE",
+      "android.permission.SYSTEM_ALERT_WINDOW",
+      "android.permission.BIND_DEVICE_ADMIN"
+    ],
+    "severity": "high",
+    "action": "warn",
+    "description": "กลุ่มสิทธิ์ที่แอปควบคุมเครื่องจากระยะไกลมักขอพร้อมกัน"
+  }
+]

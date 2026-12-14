@@ -1,0 +1,10 @@
+{
+  "version": 1767225600,
+  "created_at": "2026-01-01T00:00:00Z",
+  "expires": "2026-01-08T00:00:00Z",
+  "min_app_version": 1,
+  "bundle_url": "https://example.test/rules/bundle-1767225600.json",
+  "bundle_sha256": "8a781f62aac1a239718ed9a81d5f162fb21a0d2631d58c28f59de75fac801368",
+  "key_id": "ab32c8d59c717775",
+  "signature": "1sf+WXAV4e2ROTZmch1P5zZetlNHqsylmczyCBbduaX/i539ISvN5HNRsOvvnG0gpDFOy5Yk/rPN1GUm09ELAg=="
+}
