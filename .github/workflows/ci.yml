@@ -1,0 +1,34 @@
+name: Rules CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Unit tests
+        run: python -m unittest discover -s tests -t . -v
+
+      - name: Test vector matches committed files
+        run: python make_test_vector.py --check
+
+      # Only when the check fails: print the expected files so they can be copied into testvectors/
+      - name: Print expected test vector
+        if: failure()
+        run: python make_test_vector.py --print
